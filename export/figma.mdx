@@ -3,14 +3,14 @@ title: "Export to Figma"
 sidebarTitle: "Export to Figma"
 icon: "figma"
 iconType: "brands"
-description: "Connect the Figr AI Figma Sync plugin, export one screen or every screen of a prototype to Figma as editable frames with auto layout, then ask Figr to keep editing them."
+description: "Export editable screens to Figma, review the automatic export check, fix identified issues, and chat with Figr directly in the Figma plugin."
 ---
 
 _Send your Figr screens to Figma as editable frames._
 
 <iframe src="https://www.youtube.com/embed/th-91Qr5q4Y" title="Figr screens: 25 Figma screens in one click" frameBorder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
 
-The **Figr AI Figma Sync** plugin connects Figr and Figma. Connect it first, then export screens from Figr into Figma whenever you need to polish them or hand them off. You can also ask Figr to keep editing a frame after it's in Figma.
+The **Figr AI Figma Sync** plugin connects Figr and Figma. Connect it first, then export screens from Figr into Figma whenever you need to polish them or hand them off. After exporting, Figr automatically checks the result. You can fix identified issues and chat with Figr directly in the plugin.
 
 ## Connect the plugin first
 
@@ -18,7 +18,7 @@ You only need to do this once.
 
 <Steps>
   <Step title="Find the plugin in Figma">
-    In Figma, open the Community and search for **Figr AI Figma Sync**.
+    In Figr, open **Add context** in the chat box and choose **Figma Sync** to open the plugin page.
 
     <Frame>
       <img
@@ -29,14 +29,6 @@ You only need to do this once.
   </Step>
   <Step title="Run it in the file where screens should land">
     Open the Figma design file, go to **Plugins**, and run **Figr AI Figma Sync**.
-
-    <img
-      src="/images/Screenshot-2026-10-21-at-3.57.52-PM.png"
-      alt="Screenshot 2026 10 21 At 3 57 52 PM"
-      title="Screenshot 2026 10 21 At 3 57 52 PM"
-      className="mx-auto"
-      style={{ width:"61%" }}
-    />
 
     <Frame>
       <img
@@ -78,6 +70,8 @@ You only need to do this once.
   </Step>
 </Steps>
 
+If the plugin says Figma is in the background, bring the Figma window to the front. If a screen fails to export, check the error shown for that screen and export it again.
+
 ## What comes across
 
 | What | How it arrives in Figma |
@@ -87,55 +81,49 @@ You only need to do this once.
 | Design system components | Instances of your library components, when you export into the library file itself |
 | Anything Figr can't match | A regular frame, with a note explaining why |
 
-## Ask Figr to edit an exported frame
+## Check your exported designs
 
-Your frame doesn't stop being editable by Figr once it's in Figma.
+After an export, Figr automatically compares each screen in Figma with the original design on your canvas.
+
+The export check looks for missing or extra elements, differences in layout, sizing and alignment, text wrapping or clipped text, colours, fonts, missing images, and design library variables or components that did not connect.
+
+Figr highlights the two or three most significant problems, one per affected screen, with visual references so you can see what needs attention.
+
+## Edit your exported designs in Figma
+
+The edits and fixes you previously made manually can now be handled by Figr, directly inside Figma. You can fix issues identified during the export check or ask Figr to make specific changes through the plugin chat.
+
+### Fix issues from the export check
+
+Review the differences Figr identified after the export and click **Fix in Figma** to address them in your Figma file. Figr checks each fix again and reports what it resolved and what it could not fix.
+
+<Note>
+  Figr does not overwrite your design library colours and skips frames you have changed since the export.
+</Note>
+
+### Chat with Figr inside the plugin
 
 <Steps>
-  <Step title="Select the frame in Figma">
-    With the plugin connected, select the frame you want to change.
-
-    <Frame>
-      <img
-        alt="A frame selected in Figma with the plugin open"
-        src="/images/Screenshot-2026-10-21-at-3.59.44-PM.png"
-      />
-    </Frame>
+  <Step title="Select frames in Figma">
+    Open the Figr AI Figma Sync plugin in your design file and select the frame or frames you want Figr to change.
   </Step>
-  <Step title="Describe the change in Figr's chat">
-    Back in Figr, type the change in the chat and name Figma. For example: "In Figma, add an empty state to this list."
+  <Step title="Describe the change in the plugin chat">
+    Type your request in the plugin chat. For example, "Fix the alignments" or "Add an empty state to this list."
 
-    <Frame>
-      <img
-        alt="A change for the Figma frame typed in Figr's chat"
-        src="/images/Screenshot-2026-10-21-at-4.00.24-PM.png"
-      />
-    </Frame>
+    Figr can edit layers, add frames, use existing variables and styles, and place your components directly in the Figma file.
   </Step>
-  <Step title="Review the update in Figma">
-    Figr edits the frame in place, keeping your design system styles.
-
-    <Frame>
-      <img
-        alt="The updated frame in Figma"
-        src="/images/Screenshot-2026-10-21-at-4.00.46-PM.png"
-      />
-    </Frame>
+  <Step title="Review the changes">
+    When Figr finishes, click **Changed in Figma** to jump to the layers it changed. Review the result and continue the conversation if you need further edits.
   </Step>
 </Steps>
 
-<Tip>
-  Export once your structure is settled. Small polish is quicker in Figma, but big layout changes are faster in Figr.
-</Tip>
+The plugin chat is the same conversation as your Figr canvas. Click **Open full chat in Figr** to view the full conversation.
 
-## Troubleshooting
+You can also select frames and choose **Create new canvas** to start a Figr canvas from those frames, named after your Figma file.
 
-| Issue | Fix |
-| --- | --- |
-| Figr can't find the plugin | Run Figr AI Figma Sync in your target file and check you're signed in |
-| The plugin says Figma is in the background | Bring the Figma window to the front |
-| One screen failed | Check the error shown for that screen, then export it again |
-| Components came across as frames | Export into the file that holds your component library |
+<Info>
+  Keep Figma and the plugin open while Figr edits. Plugin chat requests use credits like other Figr requests.
+</Info>
 
 ## Next
 
