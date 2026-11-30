@@ -1,78 +1,98 @@
 ---
-title: "Capture a page behind a login"
-sidebarTitle: "Capture a page behind a login"
-description: "Use the Figr Capture Chrome extension to capture any page you can see, including your logged-in product, staging or localhost, and paste it into the Figr chat."
+title: "Figr for Chrome"
+sidebarTitle: "Figr for Chrome"
+description: "Let Figr explore your live web product in your browser, including pages behind a login, to understand its styles, screens and flows before designing."
+keywords:
+  - "Figr for Chrome"
+  - "Chrome extension"
+  - "live product"
+  - "Figr Capture"
+  - "logged-in pages"
 ---
 
-_Capture any page you can see in Chrome, including your logged-in product, staging or localhost._
+Figr for Chrome lets Figr open your live web product in your own browser and explore it before designing. Instead of manually capturing screenshots or relying on an outdated Figma file, you can give Figr a link to the product you actually ship.
 
-Most of your product lives behind a login, where a link can't reach. The Figr Capture extension captures exactly what's on your screen, with its layout and visuals, so Figr can build on the real thing.
+Figr can see pages you are already signed in to, understand their layout and design styles, and follow interactions across screens. It uses what it learns to create designs and prototypes on your Figr canvas.
 
-<iframe src="https://www.youtube.com/embed/-RgWMfLZIMI" title="Capture a page with Figr Capture" frameBorder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+## Install Figr for Chrome
+
+Figr for Chrome works with Chrome, Edge and Brave.
 
 <Steps>
-  <Step title="Open Capture a webpage from the chat box">
-    In your project, click **Add context** in the chat box and choose **Capture a webpage**. This takes you to the Figr Capture extension page.
-
-    <Frame>
-      <img
-        alt="Figr chat box Add context menu with the Capture a webpage option"
-        title="Open Figr Capture from the Figr chat box"
-        src="/images/Screenshot-2026-10-22-at-12.53.35-PM.png"
-      />
-    </Frame>
+  <Step title="Add the extension">
+    Install [Figr for Chrome from the Chrome Web Store](https://chromewebstore.google.com/detail/figr-capture/bejnddahceggaeogmedenhaccoiikjmj). If you paste a product URL into Figr without the extension installed, Figr can also show you a card to add it.
   </Step>
-  <Step title="Install the extension ">
-    Add **Figr Capture** from the [Chrome Web Store](https://chromewebstore.google.com/detail/figr-capture/bejnddahceggaeogmedenhaccoiikjmj), pin it to your toolbar, and sign in with your Figr account.
-
-    <Frame>
-      <img
-        alt="Figr Capture Chrome extension listing in the Chrome Web Store"
-        title="Install the Figr Capture Chrome extension"
-        src="/images/Screenshot-2026-10-21-at-1.22.42-PM.png"
-      />
-    </Frame>
-  </Step>
-  <Step title="Open the page">
-    Log in to your product and go to the page you want Figr to see.
-
-    <Frame>
-      <img
-        alt="Logged-in product page open in Chrome with the Figr Capture extension pinned"
-        title="Open the logged-in page to capture"
-        src="/images/Screenshot-2026-10-22-at-1.03.29-PM.png"
-      />
-    </Frame>
-  </Step>
-  <Step title="Capture it">
-    Click the extension, choose **Entire screen** or **Make selection**, then click **Capture**. You can also right-click the page and choose **Capture This Page**.
-
-    <Frame>
-      <img
-        alt="Figr Capture extension panel with Entire screen, Make selection and Capture"
-        title="Capture a page behind a login with Figr Capture"
-        src="/images/Screenshot-2026-10-22-at-12.58.49-PM.png"
-      />
-    </Frame>
-  </Step>
-  <Step title="Paste it into Figr">
-    Click **Copy all captures**, then paste into the chat box in your Figr project.
-
-    <Tip>
-      Capture the states that matter, like an empty dashboard or an error screen, not just the happy path.
-    </Tip>
+  <Step title="Open a Figr canvas">
+    Open an existing canvas or create a new one in [Figr](https://app.figr.design). Use the browser where you are signed in to your product.
   </Step>
 </Steps>
 
-<Info>
-  **Capturing several pages?** Captures queue up in the extension. Capture each page in turn, then copy them all at once and paste them into one message.
-</Info>
+<Note>
+  **Already using Figr Capture?** Figr for Chrome is the updated version of the same extension. Chrome may disable it after the update. Open Chrome's Extensions menu and accept the new permissions to turn it back on.
+</Note>
+
+## Let Figr explore your product
+
+<Steps>
+  <Step title="Share your product URL">
+    Paste a link into the Figr chat and describe what you want to design. For example:
+
+    > Here's the link to my product: [your product URL]. Design a stakeholder update dashboard that matches the existing product.
+
+    You can also click **Open a live page** on the canvas, choose **Start with your live product** when creating a canvas, or accept Figr's suggestion to open a page.
+  </Step>
+  <Step title="Grant permission">
+    Before opening a new site, Figr asks for your permission. Choose **Always allow in this browser**, **Allow in this canvas**, or **Don't allow**. If Figr follows a link to another site, it asks again.
+
+    Figr opens the page in a separate background tab in your browser.
+  </Step>
+  <Step title="Sign in if needed">
+    Figr uses your existing browser session, so your product does not need to be public. If a page asks you to sign in, Figr brings that tab forward and lets you sign in yourself. Figr never enters your password.
+  </Step>
+  <Step title="Design with what Figr learns">
+    Figr explores the relevant screens and interactions, gathers design details and uses them to design on your canvas. You can ask it to explore a particular flow or examine a particular screen or state before creating your design.
+  </Step>
+</Steps>
+
+## What Figr can learn from your product
+
+| Capability | What Figr does |
+| --- | --- |
+| Read design styles | Reads actual colours, fonts, font sizes, corner radii, CSS variables and element styles, including hover and focus states. |
+| Explore user flows | Clicks, types, scrolls and navigates between screens. It can map the screens and the actions connecting them on your canvas. |
+| Capture design references | Saves a screen, full page or individual element, along with its layout, images, logos and style values. |
+| Inspect different screen sizes and themes | Can check phone-sized web views, other viewport sizes and dark mode. |
+| Check prototypes | Can click through prototypes it creates, including at different screen sizes or in dark mode. |
+
+<Tip>
+  Ask Figr to explore the screens and states relevant to your task. For example, ask it to walk through your existing onboarding flow before designing a new onboarding step.
+</Tip>
+
+Figr uses your live product as a design reference. It does not create a complete design system from a URL, and phone-sized views refer to web pages, not native mobile apps.
+
+## You're in control
+
+- Figr asks before opening a new site.
+- You enter your own passwords when signing in.
+- Figr asks before paying, buying, deleting, cancelling, sending, posting or publishing.
+- Figr works in its own background tabs in a purple **Figr** tab group, leaving your existing tabs alone. Use **Stop** on a tab marked **Figr is using this tab** to halt its activity.
+- Downloads, file uploads and pop-up dialogs are blocked. Figr hides tokens and keys it finds on pages.
+- Figr treats page content as information rather than instructions.
+
+## Troubleshooting
+
+| Issue | What to do |
+| --- | --- |
+| Figr asks you to add the extension | Install Figr for Chrome and continue in Figr. |
+| Figr Capture stopped working after an update | Open Chrome's Extensions menu, re-enable the extension and accept the new permissions. |
+| Figr opens a sign-in page | Sign in yourself in the tab Figr brings forward. |
+| Figr asks for permission again | Check whether the link leads to a different site or the earlier permission was limited to a canvas. |
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="Capture a public page" href="/context/capture-public-page">
-    Paste a link into the chat instead.
+  <Card title="Open a webpage from a link" href="/context/capture-public-page">
+    Share a public or logged-in webpage in the chat.
   </Card>
 
   <Card title="Connect your tools" href="/product-intelligence/connectors">

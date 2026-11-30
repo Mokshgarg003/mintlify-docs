@@ -1,49 +1,67 @@
 ---
-title: "Capture a public page"
-sidebarTitle: "Capture a public page"
-description: "Paste the URL of a public page, like your marketing site or help center, into the chat box and Figr reads it before it responds."
+title: "Open a webpage from a link"
+sidebarTitle: "Open a webpage"
+description: "Share a public or logged-in webpage with Figr. With Figr for Chrome, Figr can explore the live page and read its real layout, visuals and design styles."
+keywords:
+  - "webpage URL"
+  - "public page"
+  - "live product"
+  - "Figr for Chrome"
+  - "web context"
 ---
 
-*Paste a public page into the chat so Figr learns your product's content and brand.*
+Share a webpage URL in Figr's chat to help it understand the product you are designing for. You can use your marketing site, pricing page, help centre or a logged-in part of your web product.
 
-Your marketing site, pricing page or help center already says a lot about your product. Paste a link into the chat and Figr reads the page, so it knows your features, your language and your audience.
+With [Figr for Chrome](/input-research/chrome-extension), Figr opens the live page in your own browser. It can see the page as you see it, including its layout, visuals, actual design styles and interactive states.
+
+## Share a webpage with Figr
 
 <Steps>
   <Step title="Copy the page's URL">
-    Open the page in your browser and copy its link. The page must be public, so anyone can open it without logging in.
+    Open the page you want Figr to use and copy its link. With Figr for Chrome, the link can point to a public page or a page you are signed in to.
   </Step>
   <Step title="Paste it into the chat box">
-    In your project, paste the link into your message.
+    In your Figr project, paste the link into your message.
 
     <Frame>
       <img
-        alt="Public website URL pasted into the Figr chat box with a prompt"
-        title="Paste a public page link into the Figr chat"
+        alt="Website URL pasted into the Figr chat box with a design prompt"
+        title="Share a webpage URL in Figr"
         src="/images/Screenshot-2026-10-22-at-12.48.04-PM.png"
       />
     </Frame>
-
-    <Tip>
-      No design system yet? Figr can pick up your brand colours and type from your website automatically.
-    </Tip>
   </Step>
   <Step title="Say what to do with it">
-    Tell Figr how to use the page. For example: "Read our pricing page and design a plan comparison screen that uses the same plan names."
+    Tell Figr how to use the page. For example:
+
+    - "Read our pricing page and design a plan comparison screen that uses the same plan names."
+    - "Explore our existing onboarding flow before designing a new step."
   </Step>
-  <Step title="Send">
-    Figr reads the page before it responds.
+  <Step title="Send and allow Figr to open the page">
+    Figr can offer to open the page in your browser. If needed, add the Figr for Chrome extension using the card in the chat.
+
+    When Figr asks for permission to open a new site, choose whether to allow it. If the page requires a login, sign in yourself.
   </Step>
 </Steps>
 
+## What Figr reads
+
+|  | Public page without the extension | With Figr for Chrome |
+| --- | --- | --- |
+| Page content | Reads accessible public page text | Reads page content from your browser |
+| Logged-in pages | Cannot access your browser's signed-in session | Uses your existing browser session |
+| Design details | Text-based context | Reads layout, visuals, colours, typography, CSS variables and element styles |
+| User flows and interactive states | Not available through a text-only link | Can navigate between screens and inspect interactions, including hover and focus states |
+
 <Info>
-  **Want Figr to match how a page looks, not just what it says?** Capture it with the [Figr Capture](/input-research/chrome-extension) Chrome extension instead. A link gives Figr the page's text. A capture gives it the layout and visuals.
+  If you want Figr to match an existing interface or explore a live workflow, use [Figr for Chrome](/input-research/chrome-extension). You don't need to manually capture and paste screenshots of each screen.
 </Info>
 
 ## Next
 
 <CardGroup cols={2}>
-  <Card title="Capture a page behind a login" href="/input-research/chrome-extension">
-    Capture your logged-in product with Figr Capture.
+  <Card title="Figr for Chrome" href="/input-research/chrome-extension">
+    Install the extension, explore your live product and understand browser permissions.
   </Card>
 
   <Card title="Connect your tools" href="/product-intelligence/connectors">
